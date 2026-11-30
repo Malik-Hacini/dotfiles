@@ -46,6 +46,7 @@ zathura
 zathura-pdf-poppler
 # `latexmk` is shipped by `texlive-binextra` on Arch.
 texlive-binextra
+texlive-latex
 
 # Other
 vlc

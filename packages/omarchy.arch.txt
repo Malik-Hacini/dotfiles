@@ -20,6 +20,7 @@ perl-image-exiftool
 zathura
 zathura-pdf-poppler
 texlive-binextra
+texlive-latex
 vlc
 qutebrowser
 ttf-roboto-mono-nerd

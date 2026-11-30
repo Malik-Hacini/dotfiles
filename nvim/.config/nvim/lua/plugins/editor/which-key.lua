@@ -24,6 +24,13 @@ local function run_buffer_command(command_name, missing_message)
 end
 
 local function build_current_buffer()
+  -- VimTeX supplies the project root, main file, and engine for a single build.
+  if vim.fn.exists(":VimtexCompileSS") == 2 then
+    vim.cmd("update")
+    vim.cmd("VimtexCompileSS")
+    return
+  end
+
   if vim.bo.makeprg == nil or vim.bo.makeprg == "" then
     local target = vim.bo.filetype ~= "" and (vim.bo.filetype .. " buffers") or "this buffer"
     vim.notify("No build command configured for " .. target, vim.log.levels.WARN)

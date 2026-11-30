@@ -39,6 +39,9 @@ adjust your local citation workflow settings.
 
 ## Daily Commands
 
+- Build:
+  - `<leader>b` save and compile LaTeX once with VimTeX (respects the project main file
+    and engine); other filetypes use `:make`
 - Plugin management:
   - `:Lazy`
   - `:ReloadConfig` to reload config

@@ -30,6 +30,8 @@ o.bind("SUPER + H", "Focus left or previous grouped window", function()
 end)
 o.bind("SUPER + J", "Focus down", hl.dsp.focus({ direction = "d" }))
 o.bind("SUPER + K", "Focus up", hl.dsp.focus({ direction = "u" }))
+o.bind("SUPER + CTRL + UP", "Focus the monitor above", hl.dsp.focus({ monitor = "u" }))
+o.bind("SUPER + CTRL + DOWN", "Focus the monitor below", hl.dsp.focus({ monitor = "d" }))
 o.bind("SUPER + L", "Focus right or next grouped window", function()
   local window = hl.get_active_window()
   if window and window.group and window.group.current_index < window.group.size then
